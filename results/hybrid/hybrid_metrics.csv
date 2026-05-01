@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1_score,roc_auc
+Soft Voting,0.9907,0.9911,0.9889,0.99,0.9994
+Hard Voting,0.9899,0.9868,0.9917,0.9892,
+Stacking,0.991,0.9933,0.9873,0.9903,0.9994

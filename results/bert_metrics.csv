@@ -1,0 +1,2 @@
+model,val_accuracy,val_precision,val_recall,val_f1_score,val_roc_auc,accuracy,precision,recall,f1_score,roc_auc
+BERT,0.9925,0.9946,0.9896,0.9921,0.9994,0.9916,0.9917,0.9905,0.9911,0.9994

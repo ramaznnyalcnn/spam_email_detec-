@@ -1,0 +1,7 @@
+model,accuracy,precision,recall,f1_score,roc_auc
+BERT,0.9932,0.9956,0.9885,0.992,0.9989
+LinearSVC,0.9921,0.9885,0.9929,0.9907,0.9993
+MultinomialNB,0.9853,0.984,0.9813,0.9827,0.9988
+RandomForest,0.9832,0.9734,0.9874,0.9803,0.9992
+LogisticRegression,0.9814,0.9667,0.9901,0.9783,0.9982
+XGBoost,0.9613,0.9219,0.9929,0.9561,0.9967

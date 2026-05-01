@@ -1,0 +1,31 @@
+train_set,test_set,model,accuracy,precision,recall,f1_score,roc_auc
+Enron-only,Enron-only (iç),LinearSVC,0.9918,0.9884,0.9945,0.9914,0.9993
+Enron-only,Enron-only (iç),BERT,0.9916,0.9917,0.9905,0.9911,0.9994
+Enron-only,Enron-only (iç),LogisticRegression,0.9876,0.9806,0.9936,0.987,0.999
+Enron-only,Enron-only (iç),MultinomialNB,0.9873,0.9922,0.981,0.9866,0.9994
+Enron-only,Enron-only (iç),RandomForest,0.9788,0.9733,0.9822,0.9777,0.9978
+Enron-only,Enron-only (iç),XGBoost,0.9706,0.9489,0.9914,0.9697,0.9965
+Enron-only,SpamAssassin,MultinomialNB,0.605,0.518,0.9835,0.6786,0.9384
+Enron-only,SpamAssassin,BERT,0.5978,0.5134,0.9775,0.6732,0.9015
+Enron-only,SpamAssassin,LinearSVC,0.5122,0.4647,0.9923,0.633,0.9329
+Enron-only,SpamAssassin,RandomForest,0.512,0.4646,0.9912,0.6326,0.8892
+Enron-only,SpamAssassin,LogisticRegression,0.4798,0.4488,0.9951,0.6186,0.9181
+Enron-only,SpamAssassin,XGBoost,0.4661,0.4423,0.9951,0.6124,0.8211
+Combined,Combined (iç),LogisticRegression,0.9884,0.9841,0.9912,0.9876,0.9986
+Combined,Combined (iç),MultinomialNB,0.9879,0.9944,0.9795,0.9869,0.9993
+Combined,Combined (iç),LinearSVC,0.9868,0.983,0.9889,0.9859,0.9984
+Combined,Combined (iç),XGBoost,0.9729,0.9605,0.9823,0.9713,0.9968
+Combined,Combined (iç),RandomForest,0.9698,0.949,0.9884,0.9683,0.9968
+Combined,Ling-Spam,XGBoost,0.9565,0.8889,0.8376,0.8625,0.9784
+Combined,Ling-Spam,MultinomialNB,0.9371,0.7372,0.953,0.8313,0.9842
+Combined,Ling-Spam,LogisticRegression,0.9061,0.641,0.9615,0.7692,0.9859
+Combined,Ling-Spam,LinearSVC,0.8846,0.5924,0.9316,0.7243,0.9727
+Combined,Ling-Spam,BERT,0.8821,0.588,0.9209,0.7177,0.9633
+Combined,Ling-Spam,RandomForest,0.7243,0.3695,0.9829,0.5371,0.9769
+Combined,Enron 2. Yarı,BERT (B_standard),0.9881,0.991,0.9841,0.9875,0.9991
+Combined,SMS Spam,XGBoost,0.8434,0.4173,0.6526,0.5091,0.81
+Combined,SMS Spam,MultinomialNB,0.5731,0.1988,0.8022,0.3186,0.7417
+Combined,SMS Spam,BERT,0.4407,0.1717,0.9143,0.2892,0.8398
+Combined,SMS Spam,LogisticRegression,0.2816,0.1442,0.9673,0.251,0.7423
+Combined,SMS Spam,LinearSVC,0.2725,0.1426,0.9673,0.2486,0.7397
+Combined,SMS Spam,RandomForest,0.1812,0.1261,0.9408,0.2223,0.6643

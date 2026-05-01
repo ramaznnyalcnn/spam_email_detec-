@@ -1,0 +1,26 @@
+{
+  "train": {
+    "rows": 12396,
+    "unique_groups": 12169,
+    "label_counts": {
+      "ham": 6608,
+      "spam": 5788
+    }
+  },
+  "validation": {
+    "rows": 3099,
+    "unique_groups": 3040,
+    "label_counts": {
+      "ham": 1652,
+      "spam": 1447
+    }
+  },
+  "test": {
+    "rows": 3874,
+    "unique_groups": 3662,
+    "label_counts": {
+      "ham": 2065,
+      "spam": 1809
+    }
+  }
+}

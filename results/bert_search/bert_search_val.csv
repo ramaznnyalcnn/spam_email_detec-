@@ -1,0 +1,4 @@
+config,val_accuracy,val_precision,val_recall,val_f1_score,val_roc_auc
+B_standard,0.9874,0.9903,0.9827,0.9865,0.999
+C_long_context,0.9855,0.9909,0.9779,0.9843,0.9991
+A_regularized,0.9813,0.9867,0.973,0.9798,0.9986

@@ -1,0 +1,8 @@
+{
+  "best_config": "B_standard",
+  "best_config_desc": "Orta lr + hafif regularizasyon + 128 token",
+  "val_f1": 0.9865,
+  "lingspam_f1": 0.7258,
+  "enron_second_half_f1": 0.9875,
+  "best_model_dir": "/home/aydubuk/Desktop/pattern/spam_email_detection/models/bert_search/B_standard/best"
+}

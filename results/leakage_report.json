@@ -1,0 +1,128 @@
+{
+  "train_vs_validation": {
+    "exact_overlap": {
+      "overlap_count": 0,
+      "overlap_ratio": 0.0
+    },
+    "nearest_neighbor_similarity": {
+      "available": true,
+      "p50": 0.5468,
+      "p95": 0.9905,
+      "max": 1.0,
+      "count_ge_0_80": 862,
+      "count_ge_0_90": 561,
+      "count_ge_0_95": 370,
+      "top_examples": [
+        {
+          "similarity": 1.0,
+          "target_preview": "premium replica watches get the finest rolex watch replica ! we only sell premium watches . there ' s no battery in these replicas just l...",
+          "reference_preview": "premium replica watches get the finest rolex watch replica ! we only sell premium watches . there ' s no battery in these replicas just l..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "Toners and inkjet cartridges for less.... BBNF <HR> <html> <div bgcolor=\"#FFFFCC\"> <p align=\"center\"><a href=\"http://www.fabulousmail.com...",
+          "reference_preview": "Toners and inkjet cartridges for less.... RGCSOPMX <HR> <html> <div bgcolor=\"#FFFFCC\"> <p align=\"center\"><a href=\"http://www.fabulousmail..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "quick cash ! sell your timeshare ! if you ' re interested in selling or renting your timeshare or vacation membership we can help ! for a...",
+          "reference_preview": "Quick Cash! Sell your Timeshare! If you're interested in selling or renting your Timeshare or vacation membership we can help! For a free..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "save 70 percent on super viagra 246637 save 70 percent on super viagra and increase sex drive . most places charge $ 22 . 95 , we charge ...",
+          "reference_preview": "save 70 percent on super viagra 245928 save 70 percent on super viagra and increase sex drive . most places charge $ 22 . 95 , we charge ..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "re : grades mr . kaminsky , i still need grades for : israni , rakhi lu , feng planck , jeffrey so , winny taylor , orlando wankhade , sa...",
+          "reference_preview": "re : grades mr . kaminsky , i still need grades for : israni , rakhi lu , feng planck , jeffrey so , winny taylor , orlando wankhade , sa..."
+        }
+      ]
+    }
+  },
+  "train_vs_test": {
+    "exact_overlap": {
+      "overlap_count": 0,
+      "overlap_ratio": 0.0
+    },
+    "nearest_neighbor_similarity": {
+      "available": true,
+      "p50": 0.5777,
+      "p95": 0.9913,
+      "max": 1.0,
+      "count_ge_0_80": 1043,
+      "count_ge_0_90": 669,
+      "count_ge_0_95": 413,
+      "top_examples": [
+        {
+          "similarity": 1.0,
+          "target_preview": "hi Do You Want To Make $1000 Or More Per Week? If you are a motivated and qualified individual - I will personally demonstrate to you a s...",
+          "reference_preview": "hi do you want to make $ 1000 or more per week ? if you are a motivated and qualified individual - i will personally demonstrate to you a..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "save your money by getting an oem software ! need in software for your pc ? just visit our site , we might have what you need . . . best ...",
+          "reference_preview": "save your money by getting an oem software ! need in software for your pc ? just visit our site , we might have what you need . . . best ..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "cure premature ejaculation hello , did you ejaculate before or within a few minutes of penetration ? premature ejaculation occurs when yo...",
+          "reference_preview": "cure premature ejaculation hello , did you ejaculate before or within a few minutes of penetration ? premature ejaculation occurs when yo..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "re : final notice # lco 833 hi , i sent you an email last week and need to confirm everything now . please read info below and let me kno...",
+          "reference_preview": "re : final notice # 7 p 6549 hi , i sent you an email last week and need to confirm everything now . please read info below and let me kn..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "Hilarious Prank Call Service Please visit http://ukprankcalls.com to play a hilarious joke on your mates!",
+          "reference_preview": "hilarious prank call service please visit http : / / ukprankcalls . com to play a hilarious joke on your mates !"
+        }
+      ]
+    }
+  },
+  "validation_vs_test": {
+    "exact_overlap": {
+      "overlap_count": 0,
+      "overlap_ratio": 0.0
+    },
+    "nearest_neighbor_similarity": {
+      "available": true,
+      "p50": 0.4034,
+      "p95": 0.9499,
+      "max": 1.0,
+      "count_ge_0_80": 556,
+      "count_ge_0_90": 340,
+      "count_ge_0_95": 193,
+      "top_examples": [
+        {
+          "similarity": 1.0,
+          "target_preview": "save your money by getting an oem software ! need in software for your pc ? just visit our site , we might have what you need . . . best ...",
+          "reference_preview": "save your money by getting an oem software ! need in software for your pc ? just visit our site , we might have what you need . . . best ..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "cure premature ejaculation hello , did you ejaculate before or within a few minutes of penetration ? premature ejaculation occurs when yo...",
+          "reference_preview": "cure premature ejaculation hello , did you ejaculate before or within a few minutes of penetration ? premature ejaculation occurs when yo..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "want a watch ? http : / / kmq . nepel . com",
+          "reference_preview": "want a watch ? http : / / taa . nepel . com"
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "online univeristy diploma degrees o n l i n e u n i v e r s i t y d i p l o m a s d e g r e e s obtain diploma , degree , master we send ...",
+          "reference_preview": "online univeristy diploma degrees o n l i n e u n i v e r s i t y d i p l o m a s d e g r e e s obtain diploma , degree , master we send ..."
+        },
+        {
+          "similarity": 1.0,
+          "target_preview": "interview - credit derivatives dear vince : thank you for the invitation yesterday . it was a pleasure to meet you all and learn more abo...",
+          "reference_preview": "interview - credit derivatives ? ? ? ? ? ? ? ? ? ? ? ? ? ? dear vince : ? ? ? ? ? ? ? thank you for the invitation yesterday . it was a p..."
+        }
+      ]
+    }
+  }
+}

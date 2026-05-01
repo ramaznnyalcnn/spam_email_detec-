@@ -1,0 +1,30 @@
+train_set,test_set,model,accuracy,precision,recall,f1_score,roc_auc
+Enron-only,Enron-only (iç test),LinearSVC,0.9918,0.9884,0.9945,0.9914,0.9993
+Enron-only,Enron-only (iç test),BERT,0.9916,0.9917,0.9905,0.9911,0.9994
+Enron-only,Enron-only (iç test),LogisticRegression,0.9876,0.9806,0.9936,0.987,0.999
+Enron-only,Enron-only (iç test),MultinomialNB,0.9873,0.9922,0.981,0.9866,0.9994
+Enron-only,Enron-only (iç test),RandomForest,0.9788,0.9733,0.9822,0.9777,0.9978
+Enron-only,Enron-only (iç test),XGBoost,0.9706,0.9489,0.9914,0.9697,0.9965
+Enron-only,SpamAssassin 2003 (cross),MultinomialNB,0.605,0.518,0.9835,0.6786,0.9384
+Enron-only,SpamAssassin 2003 (cross),BERT,0.5978,0.5134,0.9775,0.6732,0.9015
+Enron-only,SpamAssassin 2003 (cross),LinearSVC,0.5122,0.4647,0.9923,0.633,0.9329
+Enron-only,SpamAssassin 2003 (cross),RandomForest,0.512,0.4646,0.9912,0.6326,0.8892
+Enron-only,SpamAssassin 2003 (cross),LogisticRegression,0.4798,0.4488,0.9951,0.6186,0.9181
+Enron-only,SpamAssassin 2003 (cross),XGBoost,0.4661,0.4423,0.9951,0.6124,0.8211
+Combined,Combined (iç test),LogisticRegression,0.9884,0.9841,0.9912,0.9876,0.9986
+Combined,Combined (iç test),MultinomialNB,0.9879,0.9944,0.9795,0.9869,0.9993
+Combined,Combined (iç test),LinearSVC,0.9868,0.983,0.9889,0.9859,0.9984
+Combined,Combined (iç test),XGBoost,0.9729,0.9605,0.9823,0.9713,0.9968
+Combined,Combined (iç test),RandomForest,0.9698,0.949,0.9884,0.9683,0.9968
+Combined,Ling-Spam (bağımsız),XGBoost,0.9565,0.8889,0.8376,0.8625,0.9784
+Combined,Ling-Spam (bağımsız),MultinomialNB,0.9371,0.7372,0.953,0.8313,0.9842
+Combined,Ling-Spam (bağımsız),LogisticRegression,0.9061,0.641,0.9615,0.7692,0.9859
+Combined,Ling-Spam (bağımsız),BERT,0.8915,0.6164,0.8825,0.7258,0.9545
+Combined,Ling-Spam (bağımsız),LinearSVC,0.8846,0.5924,0.9316,0.7243,0.9727
+Combined,Ling-Spam (bağımsız),RandomForest,0.7243,0.3695,0.9829,0.5371,0.9769
+Combined,SpamAssassin 2002 (bağımsız),BERT,0.9489,0.7524,0.9894,0.8548,0.9827
+Combined,SpamAssassin 2002 (bağımsız),MultinomialNB,0.9437,0.7321,0.9937,0.843,0.9606
+Combined,SpamAssassin 2002 (bağımsız),LinearSVC,0.9418,0.7246,0.9958,0.8388,0.9839
+Combined,SpamAssassin 2002 (bağımsız),LogisticRegression,0.9386,0.7136,0.9958,0.8314,0.9714
+Combined,SpamAssassin 2002 (bağımsız),XGBoost,0.9373,0.7152,0.9767,0.8257,0.9799
+Combined,SpamAssassin 2002 (bağımsız),RandomForest,0.9331,0.6963,0.9937,0.8188,0.9781

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Models — too large for GitHub (BERT ~1.8GB each, joblib files)
+models/*
+!models/.gitkeep
+
+# Raw data — too large for GitHub (285MB+ CSV files)
+data/raw/*
+!data/raw/.gitkeep
+
+# Raw corpus directories downloaded during data preparation
+data/lingspam_raw/
+data/sa2002_raw/
+data/spamassassin_raw/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
